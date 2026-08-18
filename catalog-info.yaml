@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: payments-api-4
+  description: services demo 4
+  annotations:
+    # --- GitHub ---
+    github.com/project-slug: oarcia/demo-front
+
+    # --- SonarQube (tarjeta de calidad/SAST en la página del componente) ---
+    # Formato: <instancia>/<projectKey>. "default" es la instancia de app-config.
+    sonarqube.org/project-key: default/oarcia_demo-front
+
+    # --- Kubernetes (tarjeta de estado de pods) ---
+    backstage.io/kubernetes-id: payments-api-4
+    backstage.io/kubernetes-namespace: demo-cncf
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/guests
